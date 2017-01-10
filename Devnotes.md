@@ -1,11 +1,9 @@
-# Devnotes
+# Release new version
 
-## Release new version
-
-### Composer
+## Composer
 Create a release via Github interface
 
-### Standalone Zipfile
+## Standalone Zipfile
 Make sure you have an updated clone of the repository in a folder named justimmo-wordpress-plugin.
 Replace x.x.x in tar command with version number and upload the file to the previously created release via Github Interface
 ```bash
@@ -17,7 +15,7 @@ cd ..
 tar -czv --exclude=.idea --exclude=.git --exclude=.svn --exclude=.git -f justimmo-wordpress-plugin-x.x.x.tar.gz justimmo-wordpress-plugin
 ```
 
-### Wordpress Plugin Archive
+## Wordpress Plugin Archive
 tbd as soon as we get svn access
 
 
