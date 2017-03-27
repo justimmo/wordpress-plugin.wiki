@@ -13,6 +13,7 @@ composer update --with-dependencies
 git push --force origin package
 cd ..
 tar -czv --exclude=.idea --exclude=.git --exclude=.svn --exclude=.git -f justimmo-wordpress-plugin-x.x.x.tar.gz justimmo-wordpress-plugin
+zip --exclude="*.idea*" --exclude="*.git*" --exclude="*.svn*" -r justimmo-wordpress-plugin-x.x.x.zip justimmo-wordpress-plugin
 ```
 
 ## Wordpress Plugin Archive
